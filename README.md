@@ -11,4 +11,4 @@ Run locally
 python scripts/fetch_digest.py
 
 <!-- latest -->
-**Latest:** [2026-12-31](digest/2026/12/2026-12-31.md)
+**Latest:** [2027-01-01](digest/2027/01/2027-01-01.md)
